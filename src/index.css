@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-tajawal: "Tajawal", system-ui, sans-serif;
+}
+
+@layer utilities {
+  .font-tajawal {
+    font-family: var(--font-tajawal);
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media print {
+  body {
+    background-color: white !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
